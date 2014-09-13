@@ -1,0 +1,1 @@
+im Folgenden wird die Standard Installation beschrieben.
