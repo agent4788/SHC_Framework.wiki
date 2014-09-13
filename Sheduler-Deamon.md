@@ -1,0 +1,1 @@
+Hier wird die Funktion, Installation und Einrichtung des Sheduler Daemons beschrieben.
