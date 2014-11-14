@@ -1,0 +1,1 @@
+Unterstützte Sensoren:
