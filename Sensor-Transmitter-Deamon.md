@@ -1,1 +1,0 @@
-Hier wird die Funktion, Installation und Einrichtung des Sensor Transmitter Deamon beschrieben.
