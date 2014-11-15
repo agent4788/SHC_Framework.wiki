@@ -2,7 +2,7 @@
 * DS18B20, DS18S20, DS1820 [Temperatur] {Raspberry Pi, Arduino}
 * DHT 11, DHT 22, AM2302 [Temperatur, Luftfeuchte] {Raspberry Pi, Arduino}
 * BMP 085, BMP 180 [Temperatur, Lufdruck, Standorthöhe] {Raspberry Pi, Arduino}
-* Analoghygrometer [Feuchtigkeit] {Arduino}
+* Hygrometer (Analog) [Feuchtigkeit] {Arduino}
 * Rain Sensor (Analog) [Feuchtigkeit] {Arduino}
 * LDR (Analog) [Lichtstärke] {Arduino}
 
