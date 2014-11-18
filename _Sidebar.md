@@ -4,7 +4,7 @@
 
 ***
 
-Konfiguration
+### Konfiguration
  * [[Funksteckdosen usw.|]]
  * [[Sensoren|]]
  * [[Bedingungen|]]
@@ -13,5 +13,5 @@ Konfiguration
 
 ***
 
-Schnittstellen
+### Schnittstellen
  * [[Sensoren|]]
