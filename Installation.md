@@ -12,6 +12,8 @@ Bevor die Installation losgehen kann müssen alle Pakete aktuell sein und git-co
 ~ $ sudo apt-get install lighthttpd
 `
 
+***
+
 **Basisinstallation:**
 Nun kann mit der eigentlichen installation begonnen werden. In der Standardinstalation wird das SHC unter /var/www wie folgt installiert.
 `
@@ -25,6 +27,8 @@ Nun kann mit der eigentlichen installation begonnen werden. In der Standardinsta
 `
 Nach diesen Schritten ist die Weboberfläche einsatzbereit und sollte unter [http://localhost/shc?app=shc](http://localhost/shc?app=shc) erreichbar sein.
 
+***
+
 Nachdem die Weboberfläche läuft ist es an der Zeit die Wichtigsten Dienste zu installieren/Konfigurieren.
 Im ersten Step wird der Scheduler Deamon benötigt, diese sorgt für die Zeitschaltfunktionen, aktualisiert die Daten von Eingängen und benutzern zu Hause. Dieser Dienst sollte immer laufen und kann auch nur in der Hauptinstallation genutzt werden.
 Der Sheduler muss nicht konfiguriert werden und kann somit sofort zum Test gestartet werden:
@@ -32,6 +36,8 @@ Der Sheduler muss nicht konfiguriert werden und kann somit sofort zum Test gesta
 /var/www/shc $ php index.php app=shc -sh
 `
 Erscheint nicht innerhalb von ca. 2 Minuten eine Fehlermeldung ist der Dienst lauffähig und der Testlauf kan mit STRG + C abgebrochen werden.
+
+***
 
 Der zweite Wichtige Dienst ist der Schaltserver, dieser Sendet die 433MHz Befele, schreinbt und liest GPIO's des Raspberry Pi. Dieser Dienst kann auf dem Raspberry Pi mit der Hauptinstallation laufen, kann aber auch auf einem separaten Raspberry Pi laufen. Im SHC können auch mehrere Schaltserver genutzt werden.
 Für die Standardinstallation wird hier die Installation auf dem Raspberry Pi mit der Hauptinstallation beschrieben.
@@ -58,6 +64,7 @@ Ist das lesen und/oder schreiben von GPIOs aktiviert wird wiringpi benötigt. Mi
 `
 wiringpi install
 `
+***
 
 Ist alles entsprechend installiert sollte man kurz testen ob der Dienst Fehlerfrei startet. Dies geschiet wie folgt:
 `
