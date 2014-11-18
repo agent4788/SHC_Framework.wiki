@@ -25,6 +25,8 @@ Nun kann mit der eigentlichen installation begonnen werden. In der Standardinsta
     /var/www/shc $ sudo chmod 0755 -R ./
     /var/www/shc $ sudo chown www-data:www-data -R ./
 
+# Ramdisk erstellen
+
 Nach diesen Schritten ist die Weboberfläche einsatzbereit und sollte unter [http://localhost/shc?app=shc](http://localhost/shc?app=shc) erreichbar sein.
 
 ***
