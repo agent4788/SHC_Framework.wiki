@@ -1,6 +1,8 @@
-Installation
+### Installation
  * [[Grundinstallation|Installation]]
  * [[verteilelte Installation|]]
+
+***
 
 Konfiguration
  * [[Funksteckdosen usw.|]]
@@ -8,7 +10,8 @@ Konfiguration
  * [[Bedingungen|]]
  * [[Schaltpunkte|]]
  * [[Ereignisse|]]
- * [[Sensoren|]]
+
+***
 
 Schnittstellen
  * [[Sensoren|]]
