@@ -22,7 +22,8 @@ Durch diese Befehle wird das System aktualisiert, git, PHP und der Lighttpd Webs
 Nun kann mit der eigentlichen installation begonnen werden. In der Standardinstalation wird das SHC unter /var/www wie folgt installiert.
 
     ~ & cd /var/www
-    /var/www $ sudo git clone git@github.com:agent4788/SHC_Framework.git
+    /var/www $ sudo git clone https://github.com/agent4788/SHC_Framework
+    /var/www $ sudo mv SHC_Framework/ shc/
     /var/www $ sudo chmod 0777 -R shc/
     /var/www $ cd shc/
     /var/www/shc $ git checkout testing
