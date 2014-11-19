@@ -33,7 +33,7 @@ Nun kann mit der eigentlichen installation begonnen werden. In der Standardinsta
 
 Um die Anwendung zu beschleunigen und die SD Karte vor unnötig vielen Schreibzugriffen zu verschonen empfehle ich den Cache in eine Ramdisk zu verlegen. D.h. das ist ein kleiner Speicherbereich im Arbeitsspeicher der sehr schnel lesbar und schreibbar ist und dem sehr viele schreibvorgänge nichts aus machen. Damit Linux die Ramdisk beim starten des Raspberry Pi erstellt muss folgende Zeile in die /etc/fstab Datei eingetragen werden:
 
-    tmpfs         /tmp      tmpfs   nosuid,size=5M         0       0
+    tmpfs         /var/www/shc/rwf/data/cache      tmpfs   nosuid,size=5M         0       0
 
 **Wichtig:** DIe letzte Zeile der Datei muss eine leerzeile sein!
 
