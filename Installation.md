@@ -27,9 +27,9 @@ Nun kann mit der eigentlichen installation begonnen werden. In der Standardinsta
     /var/www $ sudo chmod 0777 -R shc/
     /var/www $ cd shc/
     /var/www/shc $ git checkout testing
+    /var/www/shc $ php shc_install.php
     /var/www/shc $ sudo chmod 0755 -R ./
     /var/www/shc $ sudo chown www-data:www-data -R ./
-    /var/www/shc $ php shc_install.php
 
 Um die Anwendung zu beschleunigen und die SD Karte vor unnötig vielen Schreibzugriffen zu verschonen empfehle ich den Cache in eine Ramdisk zu verlegen. D.h. das ist ein kleiner Speicherbereich im Arbeitsspeicher der sehr schnel lesbar und schreibbar ist und dem sehr viele schreibvorgänge nichts aus machen. Damit Linux die Ramdisk beim starten des Raspberry Pi erstellt muss folgende Zeile in die /etc/fstab Datei eingetragen werden:
 
