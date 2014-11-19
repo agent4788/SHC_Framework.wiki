@@ -28,8 +28,7 @@ Nun kann mit der eigentlichen installation begonnen werden. In der Standardinsta
     /var/www $ cd shc/
     /var/www/shc $ git checkout testing
     /var/www/shc $ php shc_install.php
-    /var/www/shc $ sudo chmod 0755 -R ./
-    /var/www/shc $ sudo chown www-data:www-data -R ./
+    /var/www/shc $ sudo chmod 0777 -R ./
 
 Um die Anwendung zu beschleunigen und die SD Karte vor unnötig vielen Schreibzugriffen zu verschonen empfehle ich den Cache in eine Ramdisk zu verlegen. D.h. das ist ein kleiner Speicherbereich im Arbeitsspeicher der sehr schnel lesbar und schreibbar ist und dem sehr viele schreibvorgänge nichts aus machen. Damit Linux die Ramdisk beim starten des Raspberry Pi erstellt muss folgende Zeile in die /etc/fstab Datei eingetragen werden:
 
@@ -38,6 +37,8 @@ Um die Anwendung zu beschleunigen und die SD Karte vor unnötig vielen Schreibzu
 **Wichtig:** DIe letzte Zeile der Datei muss eine leerzeile sein!
 
 Nach diesen Schritten ist die Weboberfläche einsatzbereit und sollte unter [http://localhost/shc?app=shc](http://localhost/shc?app=shc) erreichbar sein.
+
+Mit dem Benutzernamen "admin" und dem Passwort "admin" kann man sich am SHC anmelden.
 
 ### Sheduler
 Nachdem die Weboberfläche läuft ist es an der Zeit die Wichtigsten Dienste zu installieren/Konfigurieren.
