@@ -26,12 +26,12 @@ Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das autostart Scri
 ### DS18x20
 Das auslesen von DS18x20 Sensoren wird direkt vom Kernel untersützt. Es müssen lediglich die Kernel Module aktiviert werden. Dazu muss in die Datei /etc/modules eingetragen werden. Mit 
 
-   sudo nano /etc/modules
+    sudo nano /etc/modules
 
 wird der Editor geöffnet, in der datei muss dann folgendes eingetragen werden:
 
-   w1-gpio
-   w1-therm
+    w1-gpio
+    w1-therm
 
 Nach dem speichern undeinem neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
 
