@@ -68,15 +68,7 @@ Zusätzlich kann in der /etc/pilight/settings.json Datei die Weboberfläche von 
 
     "webserver-enable": 0
 
-Zusätzlich muss die sudoers Datei angepasst werden, da pilight mit root Rechten verwendet werden muss. Zuvor empfhele ich aber ein Backup der SD karte zu erstellen, bei Konfigurationsfehlern kann man sich schnell aus dem System aussperren. 
-
-Mit folgendem Befehl wird der Editor zum vearbeiten der sudoers Datei geöffnet:
-
-    /var/www/shc $ sudo visudo
-
-Als letzte Zeile tragt ihr folgende Zeile in die Datei ein:
-
-    www-data ALL = NOPASSWD:  /usr/local/bin/pilight-send
+Zusätzlich muss die sudoers Datei angepasst werden, das ist im Artikel [[sudoers Datei anpassen|sudoers Datei anpassen]] beschrieben.
 
 Ist das lesen und/oder schreiben von GPIOs aktiviert wird wiringpi benötigt. Mit den folgenden Befehlen wird wiringpi installiert:
 
