@@ -11,13 +11,13 @@ Für alle folgenden änderungen an der sudosers datei sollte der Editor mit folg
 Nach der Pilight installation muss noch der pilight-send Befehl für den www-data User aktiviert werden.
 Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
 
-    pilight
+    www-data ALL = NOPASSWD:  /usr/local/bin/pilight-send
 
 ### schalten von Funksteckdosen mit rcswitch-pi
 Nach der rcswitch-pi installation muss noch der send Befehl für den www-data User aktiviert werden.
 Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
 
-    rcswitch-pi
+    www-data ALL = NOPASSWD:  /opt/rcswitch-pi/send
 
 ### Herunterfahren/Neustart
 Damit die Buttons für das Herunterfahren/Neustarten funktionieren mussen die beiden Befehle ebenfalls für den www-data User aktiviert werden. Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
