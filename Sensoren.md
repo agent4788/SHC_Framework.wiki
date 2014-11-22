@@ -36,6 +36,32 @@ wird der Editor geöffnet, in der datei muss dann folgendes eingetragen werden:
 Nach dem speichern undeinem neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
 
 ### DHT11/22 AM2302
+Das auslesen von DHT Sensoren wird nicht direkt vom Raspberry Pi unterstützt und erfordert zusätzliche Treiber. Das SHC verwendet die Adafruit DHT Python Libary die wie folgt installiert wird:
+
+    sudo apt-get install build-essential python-dev
+    ~ $ git clone https://github.com/adafruit/Adafruit_Python_DHT
+    ~ $ cd Adafruit_Python_DHT
+    ~/Adafruit_Python_DHT $ sudo python setup.py install
+
+Danach muss das Script zum auslesen von DHT Sensoren noch in der sudoers Datei eingetragen werden. Das ist im Artikel [[sudoers Datei anpassen|sudoers Datei anpassen]] beschrieben.
+
+Nach der Installation müssen die einzelnen Sensoren noch am Sensor sender angemeldet werden dazu muss folgender Befehl aufgerufen werden:
+
+    /var/www/shc $ php index.php app=shc ...
+
+Dannach werden automatisch die ausgelesenen Daten der angemeldeten DHT Sensoren an den Sensor Empfänger gesetdet.
 
 ### BMP085/180
+Das auslesen von BMP Sensoren wird nicht direkt vom Raspberry Pi unterstützt und erfordert zusätzliche Treiber. Das SHC verwendet die Adafruit BMPPython Libary die wie folgt installiert wird:
 
+    ~ $ git clone https://github.com/adafruit/Adafruit_Python_BMP
+    ~ $ cd Adafruit_Python_BMP
+    ~/Adafruit_Python_BMP $ sudo python setup.py install
+
+Danach muss das Script zum auslesen von BMP Sensoren noch in der sudoers Datei eingetragen werden. Das ist im Artikel [[sudoers Datei anpassen|sudoers Datei anpassen]] beschrieben.
+
+Nach der Installation müssen die einzelnen Sensoren noch am Sensor sender angemeldet werden dazu muss folgender Befehl aufgerufen werden:
+
+    /var/www/shc $ php index.php app=shc ...
+
+Dannach werden automatisch die ausgelesenen Daten der angemeldeten DHT Sensoren an den Sensor Empfänger gesetdet. Es kann nur ein BMP Sensor pro Raspberry Pi verwendet werden.
