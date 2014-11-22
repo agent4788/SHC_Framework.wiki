@@ -47,7 +47,7 @@ Danach muss das Script zum auslesen von DHT Sensoren noch in der sudoers Datei e
 
 Nach der Installation müssen die einzelnen Sensoren noch am Sensor sender angemeldet werden dazu muss folgender Befehl aufgerufen werden:
 
-    /var/www/shc $ php index.php app=shc ...
+    /var/www/shc $ php index.php app=shc -st -addDHT <id (0-999)> <typ (11|22|2302)> <pin (wiringpi)>
 
 Dannach werden automatisch die ausgelesenen Daten der angemeldeten DHT Sensoren an den Sensor Empfänger gesetdet.
 
@@ -62,6 +62,6 @@ Danach muss das Script zum auslesen von BMP Sensoren noch in der sudoers Datei e
 
 Nach der Installation müssen die einzelnen Sensoren noch am Sensor sender angemeldet werden dazu muss folgender Befehl aufgerufen werden:
 
-    /var/www/shc $ php index.php app=shc ...
+    /var/www/shc $ php index.php app=shc -st -enableBMP <id (0-999)>
 
 Dannach werden automatisch die ausgelesenen Daten der angemeldeten DHT Sensoren an den Sensor Empfänger gesetdet. Es kann nur ein BMP Sensor pro Raspberry Pi verwendet werden.
