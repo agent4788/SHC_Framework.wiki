@@ -12,14 +12,14 @@ Das SHC selbst liefert 2 Dienste mit die Sensordaten vom Raspberry Pi und vom Ar
 
 Um den Sensor Empfänger zu aktivieren muss die Koniguration des Sensor Empfängers mit folgendem Befehl aufgerufen werden:
 
-    php index.php app=shc -sr -c
+    /var/www/shc $ php index.php app=shc -sr -c
 
 Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das autostart Script bereits aktiviert startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch.
 
 ## Sensoren am Raspberry Pi
 Sollen Sensordaten vom Raspberry Pi verwendet werden muss zuerst der Sensor Sender aktiviert werden, dazu muss die Konfiguration aufgerufen werden bei der auch der Dienst aktiviert werden kann.
 
-    php index.php app=shc -st -c
+    /var/www/shc $ php index.php app=shc -st -c
 
 Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das autostart Script bereits aktiviert startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch. Wichitig ist das die Sensor Punkt ID eindutig im gesamten Netzwerk ist, sonst können sich verschiedene Sensordaten überschreiben.
 
