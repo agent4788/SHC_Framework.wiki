@@ -3,7 +3,11 @@ Um die Rückwärtskombatibilität zu gewährleisten ist es weiterhin möglich rc
 ### rcswitch-pi Installation
 Zuerst muss rcswitch-pi heruntergeladen und kompiliert werden. Dies wird mit den folgenden Befehlen realisiert:
 
-    rcswitch-pi install
+    ~ $ cd /opt
+    /opt $ sudo git clone https://github.com/r10r/rcswitch-pi.git
+    /opt $ cd rcswitch-pi
+    /opt/rcswitch-pi $ sudo make
+
 
 Nach der installation von rcswitch-pi muss noch die sudoers Dae angepasst werden damit der send Befehl auch über die Weboberfläche verwendet werden kann. Beschrieben wird die anpassung im Artikel [[sudoers Datei anpassen|sudoers Datei anpassen]].
 
