@@ -22,22 +22,22 @@ Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
 ### Herunterfahren/Neustart
 Damit die Buttons für das Herunterfahren/Neustarten funktionieren mussen die beiden Befehle ebenfalls für den www-data User aktiviert werden. Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
 
-   reboot/shutdown
+    www-data ALL = NOPASSWD:  /sbin/reboot, /sbin/halt
 
 ### DHT Sensoren am Raspbery Pi
 Sollen DHT Sensoren am Raspberry Pi ausgelesen werdenn muss folgendes in die sudoers Datei eingetragen werden:
 
-    dht lesen
+    www-data ALL = NOPASSWD:  /var/www/shc/shc/lib/external/python/dht.py
 
 ### BMP Sensoren am Raspberry Pi
 Sollen BMP Sensoren am Raspberry Pi ausgelesen werdenn muss folgendes in die sudoers Datei eingetragen werden:
 
-    dht lesen
+    www-data ALL = NOPASSWD:  /var/www/shc/shc/lib/external/python/bmp.py
 
 ### Beispiel alle Funktionen aktiviert:
 Zuletzt noch ein Beispiel mit der Zeile aus der sudoers Datei wenn alle Optionen aktiviert sind.
 
-    zeile
+    www-data ALL = NOPASSWD: /opt/rcswitch-pi/send, /usr/local/bin/pilight-send, /sbin/reboot, /sbin/halt, /var/www/shc/shc/lib/external/python/dht.py, /var/www/shc/shc/lib/external/python/bmp.py
 
 **Wichtig:** Ist aber z.B.: rcswitch-pi nicht installiert darf auch die Datei nicht in der auflistung stehen, sonst führt
 das zu einem Fehler und man sperrt sich aus dem System aus.
