@@ -1,5 +1,3 @@
-# _**!!Installation für die Testversion (für die Finale Version wird es noch einige änderungen geben)!!**_
-
 Hier wird die Standard Installation unter /var/www beschrieben, sollte die Installation in anderen Pfaden erfolgen müssen alle Befehle entsprechend angepasst werden.
 
 ## Vorbereitung vor der installation:
@@ -26,7 +24,6 @@ Nun kann mit der eigentlichen installation begonnen werden. In der Standardinsta
     /var/www $ sudo mv SHC_Framework/ shc/
     /var/www $ sudo chmod 0777 -R shc/
     /var/www $ cd shc/
-    /var/www/shc $ git checkout testing
     /var/www/shc $ php shc_install.php
     /var/www/shc $ sudo chmod 0777 -R ./
 
