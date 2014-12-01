@@ -6,6 +6,11 @@
 * Rain Sensor (Analog) [Feuchtigkeit] {Arduino}
 * LDR (Analog) [Lichtstärke] {Arduino}
 
+## Grundlegendes zu Sensoren Sensorpunkten im SHC
+Alle Sensoren werden einem Sensorpunkt zugewiesen. Beispielein Raspberry Pi mit einem DS18B20 Sensor und einem DHT11 Senso, der Raspberry Pi ist der Sensorpunkt und muss eine eindeutige Sensorpunkt ID bekommen. Die Sensoren bekommen jeweils eine eindeutige Sensor ID. 
+Sensorpunkte die mit Batterie betrieben werden können an das SHC eine Batteriespannung melden, diese wird dann in der Sensor Punkt verwaltung mit angezeigt, sowie die Zeit die seit dem letzten Kontakt vergangen ist.
+Die Sensorpunkt ID und auch die Sensor ID muss zwichen 1 und 998 liegen und muss Systemweit eindeutig sein. Zwei verschiedene Sensoren mit der gleichen ID würden sich überschreiben.
+
 ## Sensor Empfänger aktivieren/konfigurieren
 Um Sensordaten im SHC zu verwenden muss zuerst der Sensor Empfänger aktivieren/konfigurieren werden. Der Sensor empfänger bekommt von allen möglcihen Datenquellen die Sensordaten per UDP gesendet. 
 Das SHC selbst liefert 2 Dienste mit die Sensordaten vom Raspberry Pi und vom Arduino an den Sensor Empfänger senden. Es können aber auch Sensordaten aus anderen Quellen kommen dazu muss die Schnittstelle wie in der Schnittstellenbeschreibung eingehaltenwerden.
