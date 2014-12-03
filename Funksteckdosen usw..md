@@ -9,5 +9,12 @@ Mit Aktivitäten können die oben genannten Elemente Gruppiert werden und somit 
 ### Countdowns
 Countdowns gleichen in ihrer Funktion den Aktivitäten und Gruppieren die oben genannten Elemente. Zusätzlich wird ein Countdown nach einer Einstellbaren Zeit automatisch wieder aus geschalten.
 
+### Funksteckdosen
+Funksteckdosen können mit dem SHC über pilight oder rcswitch-pi verwendet werden. 
+
+Soll eine Funsteckdose mit rcswitch-pi verwendet werden muss zuerst die [[gesonderte Installation von rcswitch-pi|rcswitch pi als Fallback]] durchgeführt werden. Dannach können Funksteckdosen unter verwendung des Protokolls "Elro mit rcswitch-pi" geschaltet werden.
+
+Eine Liste mit den von pilight untersützten Steckdosen findet iht im [pilight Wiki](http://wiki.pilight.org/doku.php/devices). Soll nun eine Funksteckdose mit pilight geschaltet werden muss zuerst das passende Protokoll gesucht werden, auch dazu gibt es eine gute Dokumentation im [pilight Wiki](http://wiki.pilight.org/doku.php/protocols). 
+
 
 
