@@ -17,4 +17,4 @@
 ***
 
 ### Schnittstellen
- * [[Sensoren Schnittstellenbeschreibung|]]
+ * [[Sensorempfänger|]]
