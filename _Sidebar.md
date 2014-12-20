@@ -18,3 +18,9 @@
 
 ### Schnittstellen
  * [[Sensorempfänger|]]
+
+
+***
+
+### FAQ
+ * [[Troubleshooting|Troubleshooting]]
