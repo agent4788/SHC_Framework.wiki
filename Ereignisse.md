@@ -5,6 +5,8 @@ Ereignisse überachen Zustandsänderungen (z.B.: ein Benutzer kommt nach Hause).
 * Eingang wechselt von 1 auf 0
 * ein Benutzer kommt nach Hause
 * ein Benutzer geht von zu Hause weg
+* Sonnenaufgang
+* Sonnenuntergang
 * Temteratur steigt über einen definierten Wert
 * Temteratur fällt unter einen definierten Wert
 * Luftfeuchte steigt über einen definierten Wert
