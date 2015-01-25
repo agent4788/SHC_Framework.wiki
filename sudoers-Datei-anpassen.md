@@ -37,7 +37,11 @@ Sollen BMP Sensoren am Raspberry Pi ausgelesen werdenn muss folgendes in die sud
 ### Beispiel alle Funktionen aktiviert:
 Zuletzt noch ein Beispiel mit der Zeile aus der sudoers Datei wenn alle Optionen aktiviert sind.
 
-    www-data ALL = NOPASSWD: /opt/rcswitch-pi/send, /usr/local/bin/pilight-send, /sbin/reboot, /sbin/halt, /var/www/shc/shc/lib/external/python/dht.py, /var/www/shc/shc/lib/external/python/bmp.py
+    www-data ALL = NOPASSWD: /opt/rcswitch-pi/send
+    www-data ALL = NOPASSWD: /usr/local/bin/pilight-send
+    www-data ALL = NOPASSWD: /sbin/reboot, /sbin/halt
+    www-data ALL = NOPASSWD: /var/www/shc/shc/lib/external/python/dht.py
+    www-data ALL = NOPASSWD: /var/www/shc/shc/lib/external/python/bmp.py
 
-**Wichtig:** Ist aber z.B.: rcswitch-pi nicht installiert darf auch die Datei nicht in der auflistung stehen, sonst führt
-das zu einem Fehler und man sperrt sich aus dem System aus.
+**Wichtig:** Ist aber z.B.: rcswitch-pi nicht installiert darf auch die Datei nicht in der auflistung stehen, sonst führt das zu einem Fehler und man sperrt sich aus dem System aus.
+Nicht benötigte Zeilen sollten somit durch # als erstes Zeichen der Zeile auskommentiert werden.
