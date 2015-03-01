@@ -67,6 +67,8 @@ Zusätzlich kann in der /etc/pilight/settings.json Datei die Weboberfläche von 
 
 Zusätzlich muss die sudoers Datei angepasst werden, das ist im Artikel [[sudoers Datei anpassen|sudoers Datei anpassen]] beschrieben.
 
+### wiringpi Installieren
+
 Ist das lesen und/oder schreiben von GPIOs aktiviert wird wiringpi benötigt. Mit den folgenden Befehlen wird wiringpi installiert:
 
     /var/www/shc $ ~
