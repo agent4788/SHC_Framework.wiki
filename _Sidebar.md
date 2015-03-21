@@ -21,6 +21,7 @@
  * [[Schaltfunktionen extern nutzen|]]
  * [[Kommandozeile|]]
  * [[eigene Seiten erstellen|]]
+ * [[die Startseite anpassen|]]
 
 ***
 
