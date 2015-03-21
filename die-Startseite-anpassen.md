@@ -17,3 +17,10 @@ Die erste ist den Inhalt des Tabs direkt in der Starseite mit ein zu betten. Daz
 
 ### Tab mit extenem Inhalt 
 
+Auch hier muss zuest ein Listeneintrag vorgenommen werden, aber diesmal mit einem Link.
+
+**Beispiel:**
+
+`<li><a href="index.php&app=shc&ajax=ownIndexTab">Tab Name</a></li>`
+
+Mehr ist nicht notwendig für die Enbindung auf der Startseite, wird das Tab Aktiviert lädt jQuery automatisch den Inhalt des Tabs per Ajax nach. In diesem fall würde nach der OwnIndexTabAjax.class.php Klasse/Datei gesucht werden.
