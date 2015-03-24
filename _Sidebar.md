@@ -33,7 +33,10 @@
 ### FAQ
  * [[Troubleshooting|Troubleshooting]]
 
+***
+
 ### Installation Version 2.2
  * [[Raspberry Pi|]]
  * [[Banana Pi|]]
- * [[Pilight|]]
+ * [[sudoers Datei anpassen|]]
+ * [[pilight|]]
