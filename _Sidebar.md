@@ -1,4 +1,6 @@
 ### Installation
+ * [[Raspberry Pi|]]
+ * [[Banana Pi|]]
  * [[Hardware anschliesen|]]
  * [[Grundinstallation|Installation]]
  * [[sudoers Datei anpassen|]]
