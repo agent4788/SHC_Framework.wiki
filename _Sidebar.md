@@ -1,6 +1,4 @@
 ### Installation
- * [[Raspberry Pi|]]
- * [[Banana Pi|]]
  * [[Hardware anschliesen|]]
  * [[Grundinstallation|Installation]]
  * [[sudoers Datei anpassen|]]
@@ -34,3 +32,8 @@
 
 ### FAQ
  * [[Troubleshooting|Troubleshooting]]
+
+### Installation Version 2.2
+ * [[Raspberry Pi|]]
+ * [[Banana Pi|]]
+ * [[Pilight|]]
