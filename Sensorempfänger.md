@@ -1,3 +1,5 @@
+# Achtung: Mit Version 2.2 ändert sich die Schnittstelle komplett
+
 ### Das Sensor Protokoll des SHC
 Der Sensorempfänger kann nicht nur von den SHC eigenen Diensten Sensordaten empfangen, sonder praktisch aus jeder beliebigen Quelle. Daüfr wird ein sehr einfaches Protokoll verwendet so das es in den meisten Programmiersprachen sehr einfach zu implementieren sein sollte.
 
