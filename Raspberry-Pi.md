@@ -1,4 +1,4 @@
-# Installation (Raspberry Pi) [Draft für Version 2.2]
+# Installation (Raspberry Pi)
 
 1. Hardwareanschluss
 2. Installation PHP und Webserver
