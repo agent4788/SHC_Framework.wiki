@@ -34,8 +34,10 @@
  * [[Troubleshooting|Troubleshooting]]
 
 ***
+## Dokumentation  Version 2.2
+***
 
-### Installation Version 2.2
+### Installation
  * [[Raspberry Pi|]]
  * [[Banana Pi|]]
  * [[sudoers Datei anpassen|]]
