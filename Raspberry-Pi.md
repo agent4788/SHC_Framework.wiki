@@ -1,14 +1,15 @@
 # Installation (Raspberry Pi)
 
-1. Hardwareanschluss
-2. Installation PHP und Webserver
-3. Installation Redis und PHPRedis
-4. SHC Installation
-5. Sheduler Konfigurieren
-5. Schaltserver Konfigurieren
-6. sudoers Datei einrichten
-7. wiringpi und rcswitch-pi installieren
-8. Autostart einrichten
+1. [Hardwareanschluss](#1-Hardwareanschluss)
+2. [Installation PHP und Webserver](#2-installation-php-und-webserver)
+3. [Installation Redis und PHPRedis](#3-Installation-Redis-und-PHPRedis)
+4. Temp Ordner als Ramdisk konfigurieren
+5. SHC Installation
+6. Sheduler Konfigurieren
+7. Schaltserver Konfigurieren
+8. wiringpi und rcswitch-pi installieren
+9. sudoers Datei einrichten
+10. Autostart einrichten
 
 ### 1. Hardwareanschluss
 
@@ -25,3 +26,109 @@ Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wi
     ~ $ sudo apt-get install lighttpd
     ~ $ sudo lighty-enable-mod fastcgi
     ~ $ sudo lighty-enable-mod fastcgi-php
+
+### 3. Installation Redis und PHPRedis
+
+Redis kann einfach aus den Paketquellen installiert werden.
+
+    ~ $ sudo apt-get install redis-server
+
+PHPRedis muss von GitHub geholt ind kompiliert werden.
+
+    ~ $ sudo apt-get install php5-dev
+    ~ $ cd /opt
+    /opt $ sudo git clone https://github.com/phpredis/phpredis.git
+    /opt $ cd phpredis/
+    /opt/phpredis $ sudo phpize
+    /opt/phpredis $ sudo ./configure
+    /opt/phpredis $ sudo make && sudo make install
+    /opt/phpredis & sudo touch /etc/php5/conf.d/500-redis.ini
+    /opt/phpredis & sudo chmod 0777 /etc/php5/conf.d/500-redis.ini
+    /opt/phpredis & echo "extension=redis.so" >> /etc/php5/conf.d/500-redis.ini
+
+### 4. Temp Ordner als Ramdisk konfigurieren
+
+Um die Anwendung zu beschleunigen und die SD Karte vor unnötig vielen Schreibzugriffen zu verschonen empfehle ich den Cache in eine Ramdisk zu verlegen. D.h. das ist ein kleiner Speicherbereich im Arbeitsspeicher der sehr schnel lesbar und schreibbar ist und dem sehr viele schreibvorgänge nichts aus machen. Damit Linux die Ramdisk beim starten des Raspberry Pi erstellt muss folgende Zeile in die /etc/fstab Datei eingetragen werden:
+
+    tmpfs         /var/www/shc/rwf/data/cache      tmpfs   nosuid,size=5M         0       0
+
+**Wichtig:** DIe letzte Zeile der Datei muss eine leerzeile sein!
+Nach einem Neustart des Raspberry Pi ist nun alles für die Installation des SHC vorbereitet.
+
+### 5. SHC und PCC Installation
+
+Das SHC kann einfach in der aktuellsten Version von GitHub geholt werden und muss dann nur noch installiert werden.
+
+    ~ & cd /var/www
+    /var/www $ sudo git clone https://github.com/agent4788/SHC_Framework
+    /var/www $ sudo mv SHC_Framework/ shc/
+    /var/www $ cd shc/
+    /var/www/shc $ sudo chmod 0777 -R ./
+    /var/www/shc $ php shc_install.php
+    /var/www/shc $ sudo chmod 0777 -R ./
+
+Wer zusätzlich das PCC installieren möchte muss noch folgende Befehle ausführen:
+
+    /var/www/shc $ php pcc_install.php
+    /var/www/shc $ sudo chmod 0777 -R ./
+
+Nach diesen Schritten ist die Weboberfläche einsatzbereit und sollte unter [http://localhost/shc?app=shc](http://localhost/shc?app=shc) erreichbar sein.
+
+### 6. Sheduler Konfigurieren
+
+Nachdem die Weboberfläche läuft ist es an der Zeit die Wichtigsten Dienste zu installieren/Konfigurieren.
+Im ersten Step wird der Scheduler Deamon benötigt, diese sorgt für die Zeitschaltfunktionen, aktualisiert die Daten von Eingängen und benutzern zu Hause. Dieser Dienst sollte immer laufen und kann auch nur in der Hauptinstallation genutzt werden.
+Der Sheduler muss nicht konfiguriert werden und kann somit sofort zum Test gestartet werden:
+
+    /var/www/shc $ php index.php app=shc -sh
+
+Erscheint nicht innerhalb von ca. 2 Minuten eine Fehlermeldung ist der Dienst lauffähig und der Testlauf kan mit STRG + C abgebrochen werden.
+
+### 7. Schaltserver Konfigurieren
+
+Der zweite Wichtige Dienst ist der Schaltserver, dieser Sendet die 433MHz Befele, schreinbt und liest GPIO's des Raspberry Pi. Dieser Dienst kann auf dem Raspberry Pi mit der Hauptinstallation laufen, kann aber auch auf einem separaten Raspberry Pi laufen. Im SHC können auch mehrere Schaltserver genutzt werden.
+Für die Standardinstallation wird hier die Installation auf dem Raspberry Pi mit der Hauptinstallation beschrieben.
+
+Als erstes sollte der Schaltserver mit folgendem Befehl Konfiguriert werden:
+
+    /var/www/shc $ php index.php app=shc -ss -c
+
+Die Serveradresse und der Port können bei der Standardeinstellung '127.0.0.1:9273' belassen werden.
+Die Folgenden Einstellungen richten die Möglichkeiten des Schaltservers ein 433MHz Befehle zu senden, GPIOs zu lesen und/oder zu schreiben.
+
+### 8. wiringpi und rcswitch-pi installieren
+
+Wiringpi wird für das Lesen und/oder Schreiben von GPIOs sowie das senden der 433MHz Befehle benötigt.
+
+    /var/www/shc $ ~
+    ~ $ git clone git://git.drogon.net/wiringPi
+    ~ $ cd wiringPi
+    ~ $ git pull origin
+    ~ $ ./build
+
+Rcswitch-pi sendet die 433MHz Befehle und wird wie folgt installiert:
+
+    ~ $ cd /opt
+    /opt $ sudo git clone https://github.com/r10r/rcswitch-pi.git
+    /opt $ cd rcswitch-pi
+    /opt/rcswitch-pi $ sudo make
+
+### 9. sudoers Datei einrichten
+
+comming soon
+
+### 10. Autostart einrichten
+
+Ist alles entsprechend installiert sollte man kurz testen ob der Dienst Fehlerfrei startet. Dies geschiet wie folgt:
+
+    ~ $ cd /var/www/shc
+    /var/www/shc $ php index.php app=shc -ss
+
+Darauf hin sollte eine grün hinterlegte Meldung erscheinen die besagt das der Server läuft. Erscheint eine Fehlermeldung muss diese zuerst behoben werden.
+
+Ist alles erfolgreich installiert und auch die Test erfolgreich durchlaufen kann der Autostart wie folgt eingerichted werden:
+
+    /var/www/shc $ sudo mv shcd.sh /etc/init.d/shcd
+    /var/www/shc $ sudo update-rc.d shcd defaults
+
+Nach einem erneuten Neustart des Systemes sollten alle Dienste automatisch starten und das SHC ist einsatzbereit.
