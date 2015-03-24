@@ -1,4 +1,4 @@
-# Installation (Banana Pi) [Draft für Version 2.2]
+# Installation (Banana Pi)
 
 1. Hardwareanschluss
 2. Installation PHP und Webserver
