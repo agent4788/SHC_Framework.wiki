@@ -1,13 +1,13 @@
 # Installation auf dem Banana Pi
 
-1. [Hardwareanschluss](#1-Hardwareanschluss)
-2. [Installation PHP und Webserver](#2-installation-php-und-webserver)
+1. [Hardwareanschluss](#1-hardwareanschluss)
+2. [Installation PHP und Webserver](#2-installation-php-und-webserverr)
 3. [Installation Redis und PHPRedis](#3-installation-redis-und-phpredis)
 4. [Temp Ordner als Ramdisk konfigurieren](#4-temp-ordner-als-ramdisk-konfigurieren)
 5. [SHC Installation](#5-shc-und-pcc-installation)
 6. [Sheduler Konfigurieren](#6-sheduler-konfigurieren)
-7. [Schaltserver Konfigurieren](i#7-schaltserver-konfigurieren)
-8. [wiringBP und rcswitch-pi installieren](#8-wiringBP-und-rcswitch-pi-installieren)
+7. [Schaltserver Konfigurieren](#7-schaltserver-konfigurieren)
+8. [wiringBP und rcswitch-pi installieren](8-wiringbp-und-rcswitch-pi-installieren)
 9. [sudoers Datei einrichten](#9-sudoers-datei-einrichten)
 10. [Autostart einrichten](#10-autostart-einrichten)
 
