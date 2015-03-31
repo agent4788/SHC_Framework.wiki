@@ -125,7 +125,7 @@ Rcswitch-pi sendet die 433MHz Befehle und wird wie folgt installiert:
 
 ### 9. sudoers Datei einrichten
 
-comming soon
+Welche anpassungen an der sudoers Datei nötig sind, ist in dem Artikel [[sudoers Datei anpassen|]] beschrieben.
 
 ### 10. Autostart einrichten
 
