@@ -23,9 +23,7 @@ Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wi
     ~ $ sudo apt-get upgrade -y
     ~ $ sudo apt-get install git-core
     ~ $ sudo apt-get install php5-common php5-cgi php5-cli php-apc
-    ~ $ sudo apt-get install lighttpd
-    ~ $ sudo lighty-enable-mod fastcgi
-    ~ $ sudo lighty-enable-mod fastcgi-php
+    ~ $ sudo apt-get install apache2 libapache2-mod-php5
 
 ### 3. Installation Redis und PHPRedis
 
