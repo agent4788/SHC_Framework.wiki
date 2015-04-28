@@ -17,7 +17,7 @@
 ***
 
 ### Schnittstellen
- * [[Sensorempfänger|]]
+ * [[Sensorschnittstelle|]]
  * [[Schaltfunktionen extern nutzen|]]
  * [[Kommandozeile|]]
  * [[eigene Seiten erstellen|]]
