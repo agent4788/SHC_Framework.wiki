@@ -29,16 +29,33 @@ Sollen Sensordaten vom Raspberry Pi verwendet werden muss zuerst der Sensor Send
 Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das autostart Script bereits aktiviert startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch. Wichitig ist das die Sensor Punkt ID eindutig im gesamten Netzwerk ist, sonst können sich verschiedene Sensordaten überschreiben.
 
 ### DS18x20
+
+**Vor Kernel 3.18 (Raspbian vor Version vom Februar 2015)**
+
 Das auslesen von DS18x20 Sensoren wird direkt vom Kernel untersützt. Es müssen lediglich die Kernel Module aktiviert werden. Dazu muss in die Datei /etc/modules eingetragen werden. Mit 
 
     sudo nano /etc/modules
 
-wird der Editor geöffnet, in der datei muss dann folgendes eingetragen werden:
+wird der Editor geöffnet, in der Datei muss dann folgendes eingetragen werden:
 
     w1-gpio
     w1-therm
 
-Nach dem speichern undeinem neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
+Nach dem speichern und einem Neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
+
+**Nach Kernel 3.18 (Raspbian vor Version vom Februar 2015)**
+
+Das auslesen von DS18x20 Sensoren wird direkt vom Kernel untersützt. Es müssen lediglich die Kernel Module aktiviert werden. Dazu muss in die Datei /boot/config.txt eingetragen werden. Mit
+
+    sudo nano /boot/config.txt
+
+wird der Editor geöffnet, in der Datei muss dann folgendes eingetragen werden:
+
+    dtoverlay=w1-gpio
+
+(einfach in eine leere Zeile am ende der Datei schreiben).
+
+Nach dem speichern und einem Neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
 
 ### DHT11/22 AM2302
 Das auslesen von DHT Sensoren wird nicht direkt vom Raspberry Pi unterstützt und erfordert zusätzliche Treiber. Das SHC verwendet die Adafruit DHT Python Libary die wie folgt installiert wird:
