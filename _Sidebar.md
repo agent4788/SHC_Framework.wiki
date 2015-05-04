@@ -17,7 +17,7 @@
 ***
 
 ### Schnittstellen
- * [[Sensorempfänger|Sensorempfänger]]
+ * [[Sensorschittstelle|Sensorschittstelle]]
  * [[Schaltfunktionen extern nutzen|]]
  * [[Kommandozeile|]]
  * [[eigene Seiten erstellen|]]
@@ -42,3 +42,6 @@
  * [[Banana Pi|]]
  * [[sudoers Datei anpassen|]]
  * [[pilight|]]
+
+### Schnittstellen
+ * [[Sensorempfänger|Sensorempfänger]]
