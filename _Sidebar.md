@@ -43,5 +43,8 @@
  * [[sudoers Datei anpassen|]]
  * [[pilight|]]
 
+### Update
+ * [[Update von 2.0.x auf 2.2.x|]]
+
 ### Schnittstellen
  * [[Sensorempfänger|Sensorempfänger]]
