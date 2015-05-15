@@ -25,8 +25,9 @@
 
 ***
 
-### Sensoren am Arduino
+### Arduino
  * [[Sensoren am Arduino|]]
+ * [[Arduino Schaltserver|]]
 
 ***
 
