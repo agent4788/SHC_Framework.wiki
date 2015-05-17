@@ -83,7 +83,7 @@ Die URL sieht dann so aus:
 
     index.php?app=shc&a&ajax=pushsensorvalues&spid=1&sid=4&type=5&v1=512
 
-### Daten eines Regensensors an das SHC Senden:
+### Daten eines Lichtsensors an das SHC Senden:
 **Beispiel:**
 * Sensor Punkt ID: spid=1 (Zahl zwischen 1 und 999)
 * Sensor ID: sid=5 (Zahl zwischen 1 und 998)
