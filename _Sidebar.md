@@ -2,7 +2,7 @@
  * [[Raspberry Pi|]]
  * [[Banana Pi|]]
  * [[sudoers Datei anpassen|]]
- * [[pilight|]] sudo apt-get install pilight 5
+ * [[pilight sudo apt-get install pilight 5|]]
 
 ### Update
  * [[Update von 2.0.x auf 2.2.x|]]
