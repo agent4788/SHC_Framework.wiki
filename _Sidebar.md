@@ -1,9 +1,11 @@
 ### Installation
- * [[Hardware anschliesen|]]
- * [[Grundinstallation|Installation]]
+ * [[Raspberry Pi|]]
+ * [[Banana Pi|]]
  * [[sudoers Datei anpassen|]]
- * [[rcswitch-pi als Fallback|]]
- * [[verteilelte Installation|]]
+ * [[pilight|]]
+
+### Update
+ * [[Update von 2.0.x auf 2.2.x|]]
 
 ***
 
@@ -17,7 +19,7 @@
 ***
 
 ### Schnittstellen
- * [[Sensorschittstelle|Sensorschittstelle]]
+ * [[Sensorempfänger|Sensorempfänger]]
  * [[Schaltfunktionen extern nutzen|]]
  * [[Kommandozeile|]]
  * [[eigene Seiten erstellen|]]
@@ -35,17 +37,15 @@
  * [[Troubleshooting|Troubleshooting]]
 
 ***
-## Dokumentation  Version 2.2
+## Dokumentation  Version 2.0
 ***
 
 ### Installation
- * [[Raspberry Pi|]]
- * [[Banana Pi|]]
+ * [[Hardware anschliesen|]]
+ * [[Grundinstallation|Installation]]
  * [[sudoers Datei anpassen|]]
- * [[pilight|]]
-
-### Update
- * [[Update von 2.0.x auf 2.2.x|]]
+ * [[rcswitch-pi als Fallback|]]
+ * [[verteilelte Installation|]]
 
 ### Schnittstellen
- * [[Sensorempfänger|Sensorempfänger]]
+ * [[Sensorschittstelle|Sensorschittstelle]]
