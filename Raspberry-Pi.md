@@ -40,9 +40,9 @@ PHPRedis muss von GitHub geholt ind kompiliert werden.
     /opt/phpredis $ sudo phpize
     /opt/phpredis $ sudo ./configure
     /opt/phpredis $ sudo make && sudo make install
-    /opt/phpredis & sudo touch /etc/php5/conf.d/500-redis.ini
-    /opt/phpredis & sudo chmod 0777 /etc/php5/conf.d/500-redis.ini
-    /opt/phpredis & echo "extension=redis.so" >> /etc/php5/conf.d/500-redis.ini
+    /opt/phpredis $ sudo touch /etc/php5/conf.d/500-redis.ini
+    /opt/phpredis $ sudo chmod 0777 /etc/php5/conf.d/500-redis.ini
+    /opt/phpredis $ echo "extension=redis.so" >> /etc/php5/conf.d/500-redis.ini
 
 ### 4. Temp Ordner als Ramdisk konfigurieren
 
