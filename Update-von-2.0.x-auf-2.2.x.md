@@ -35,7 +35,11 @@ Das Update wird wie folgt gestartet:
 
     /var/www/shc $ php update.php
 
-Danach muss das neue Autostart Script nach init.d kopiert werden und nach einem Neustart ist das SHC in der neuen Version 2.2.x EInsatzbereit.
+Ist der Sensorsender bei Version 2.0 verwendet wurden muss nach dem Update der Port auf 80 geändert werden (sofern der Webserver auf Port 80 läuft):
+
+    /var/www/shc $ php index.php app=shc -st -c
+
+Danach muss das neue Autostart Script nach init.d kopiert werden und nach einem Neustart ist das SHC in der neuen Version 2.2.x Einsatzbereit.
 
     /var/www/shc $ sudo mv shcd.sh /etc/init.d/shcd
     /var/www/shc $ sudo update-rc.d shcd defaults
