@@ -98,7 +98,7 @@ Die Folgenden Einstellungen richten die Möglichkeiten des Schaltservers ein 433
 
 Wiringpi wird für das Lesen und/oder Schreiben von GPIOs sowie das senden der 433MHz Befehle benötigt.
 
-    /var/www/shc $ ~
+    /var/www/shc $ cd ~
     ~ $ git clone git://git.drogon.net/wiringPi
     ~ $ cd wiringPi
     ~ $ git pull origin
