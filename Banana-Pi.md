@@ -108,7 +108,7 @@ _Für den Banana Pi pro:_
 
 _Für den Banana Pi:_
 
-    /var/www/shc $ ~
+    /var/www/shc $ cd ~
     ~ $ git clone https://github.com/LeMaker/WiringBP.git -b bananapi
     ~ $ cd WiringBP
     ~ $ chmod +x ./build
