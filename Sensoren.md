@@ -1,4 +1,4 @@
-## folgende Sensoren werden durch das SHC unterstützt:
+## Folgende Sensoren werden durch das SHC unterstützt:
 * DS18B20, DS18S20, DS1820 [Temperatur] {Raspberry Pi, Arduino}
 * DHT 11, DHT 22, AM2302 [Temperatur, Luftfeuchte] {Raspberry Pi, Arduino}
 * BMP 085, BMP 180 [Temperatur, Lufdruck, Standorthöhe] {Raspberry Pi, Arduino}
@@ -6,9 +6,9 @@
 * Rain Sensor (Analog) [Feuchtigkeit] {Arduino}
 * LDR (Analog) [Lichtstärke] {Arduino}
 
-## Grundlegendes zu Sensoren Sensorpunkten im SHC
-Alle Sensoren werden einem Sensorpunkt zugewiesen. Beispielein Raspberry Pi mit einem DS18B20 Sensor und einem DHT11 Senso, der Raspberry Pi ist der Sensorpunkt und muss eine eindeutige Sensorpunkt ID bekommen. Die Sensoren bekommen jeweils eine eindeutige Sensor ID. 
-Sensorpunkte die mit Batterie betrieben werden können an das SHC eine Batteriespannung melden, diese wird dann in der Sensor Punkt verwaltung mit angezeigt, sowie die Zeit die seit dem letzten Kontakt vergangen ist.
+## Grundlegendes zu Sensoren/Sensorpunkten im SHC
+Alle Sensoren werden einem Sensorpunkt zugewiesen. Zum Beispiel wird ein Raspberry Pi mit einem DS18B20 Sensor und einem DHT11 Sensor verbundden, ist der Raspberry Pi der Sensorpunkt und muss eine eindeutige Sensorpunkt ID bekommen. Die Sensoren bekommen jeweils eine eindeutige Sensor ID. 
+Sensorpunkte die mit Batterie betrieben werden können an das SHC eine Batteriespannung melden, diese wird dann in der Sensorpunktverwaltung mit angezeigt, sowie die Zeit die seit dem letzten Kontakt vergangen ist.
 Die Sensorpunkt ID und auch die Sensor ID muss zwichen 1 und 998 liegen und muss Systemweit eindeutig sein. Zwei verschiedene Sensoren mit der gleichen ID würden sich überschreiben.
 
 ## Sensor Empfänger aktivieren/konfigurieren
@@ -19,14 +19,14 @@ Um den Sensor Empfänger zu aktivieren muss die Koniguration des Sensor Empfäng
 
     /var/www/shc $ php index.php app=shc -sr -c
 
-Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das autostart Script bereits aktiviert startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch.
+Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das Autostartscript bereits aktiviert, startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch.
 
 ## Sensoren am Raspberry Pi
 Sollen Sensordaten vom Raspberry Pi verwendet werden muss zuerst der Sensor Sender aktiviert werden, dazu muss die Konfiguration aufgerufen werden bei der auch der Dienst aktiviert werden kann.
 
     /var/www/shc $ php index.php app=shc -st -c
 
-Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das autostart Script bereits aktiviert startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch. Wichitig ist das die Sensor Punkt ID eindutig im gesamten Netzwerk ist, sonst können sich verschiedene Sensordaten überschreiben.
+Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das Autostartscript bereits aktiviert, startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch. Wichitig ist das die Sensor Punkt ID eindeutig im gesamten Netzwerk ist, sonst können sich verschiedene Sensordaten überschreiben.
 
 ### DS18x20
 
@@ -41,7 +41,7 @@ wird der Editor geöffnet, in der Datei muss dann folgendes eingetragen werden:
     w1-gpio
     w1-therm
 
-Nach dem speichern und einem Neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
+Nach dem speichern und einem Neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesendet. Die neu erkannten Sensoren werden dann unter raumlose Elemente in der Verwaltung der schaltbaren Elemente angezeigt.
 
 **Nach Kernel 3.18 (Raspbian vor Version vom Februar 2015)**
 
@@ -53,9 +53,9 @@ wird der Editor geöffnet, in der Datei muss dann folgendes eingetragen werden:
 
     dtoverlay=w1-gpio
 
-(einfach in eine leere Zeile am ende der Datei schreiben).
+(einfach in eine leere Zeile am Ende der Datei schreiben).
 
-Nach dem speichern und einem Neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesetdet. Die neu erkannten Sensoren werden dann unter Raumlose Elemente in Verwaltung der schaltbaren Elemente angezeigt.
+Nach dem speichern und einem Neustart des Raspberry Pi werden die Sensoren vom Sensor Sender Dienst automatisch erkannt und an den Sensor Empfänger gesendet. Die neu erkannten Sensoren werden dann unter raumlose Elemente in der Verwaltung der schaltbaren Elemente angezeigt.
 
 ### DHT11/22 AM2302
 Das auslesen von DHT Sensoren wird nicht direkt vom Raspberry Pi unterstützt und erfordert zusätzliche Treiber. Das SHC verwendet die Adafruit DHT Python Libary die wie folgt installiert wird:
