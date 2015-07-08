@@ -3,7 +3,7 @@ Da für einige Befehle root Rechte benötigt werden, muss für einige Funktionen
 ### Allgemeines zum bearbeiten der sudoers Datei
 Bevor man die sudoers Datei bearbeitet sollte ein Systembackup erstellt werden, da man bei Konfigurationsfehlern sich sehr schnell aus dem System aussperren kann. 
 Die sudoers Datei sollte nur mit visudo bearbeitet werden, da visudo zumindest noch eine Syntaxprüfung unternimmt um Fehler zu vermeiden.
-Für alle folgenden änderungen an der sudosers datei sollte der Editor mit folgendem Befehl gestartet werden:
+Für alle folgenden änderungen an der sudoers Datei sollte der Editor mit folgendem Befehl gestartet werden:
 
     sudo visudo
 
@@ -43,5 +43,5 @@ Zuletzt noch ein Beispiel mit der Zeile aus der sudoers Datei wenn alle Optionen
     www-data ALL = NOPASSWD: /var/www/shc/shc/lib/external/python/dht.py
     www-data ALL = NOPASSWD: /var/www/shc/shc/lib/external/python/bmp.py
 
-**Wichtig:** Ist aber z.B.: rcswitch-pi nicht installiert darf auch die Datei nicht in der auflistung stehen, sonst führt das zu einem Fehler und man sperrt sich aus dem System aus.
+**Wichtig:** Ist aber z.B.: rcswitch-pi nicht installiert darf auch die Datei nicht in der Auflistung stehen, sonst führt das zu einem Fehler und man sperrt sich aus dem System aus.
 Nicht benötigte Zeilen sollten somit durch # als erstes Zeichen der Zeile auskommentiert werden.
