@@ -1,6 +1,6 @@
-Bedingungen schränken Schaltpunkte und Ereignisse auf durch die einzelnen Bedingungen vorgegebene Zustände ein. Ist ein Schaltpunkt oder ein Ereignis zur ausführung begreit werden zusätzlich die Bedingungen abgefragt. Trifft also ein Schaltpungt gerade zu, aber eine Bedingung nicht (z.B.: Temperatur muss über 25°C sein) wird der Schaltpunkt nicht ausgeführt. Bedingungen in sich sind ODER Verknüpft und Bedingungen untereinander sind UND Verküpft.
+Bedingungen schränken Schaltpunkte und Ereignisse auf durch die einzelnen Bedingungen vorgegebenen Zustände ein. Ist ein Schaltpunkt oder ein Ereignis zur ausführung bereit, werden zusätzlich die Bedingungen abgefragt. Trifft also ein Schaltpunkt gerade zu, aber eine Bedingung nicht (z.B.: Temperatur muss über 25°C sein) wird der Schaltpunkt nicht ausgeführt. Bedingungen in sich sind ODER verknüpft und Bedingungen untereinander sind UND verküpft.
 
-**folgende Bedingen stehen im SHC zur verfügung:**
+**Folgende Bedingungen stehen im SHC zur verfügung:**
 * Datumsbereich (z.B.: zwischen 15.05. und 15.10.)
 * Tag der Woche (z.B.: zwischen Mittwoch und Samstag)
 * Zeit des Tages (z.B.: zwischen 15:00 und 18:00 Uhr)
