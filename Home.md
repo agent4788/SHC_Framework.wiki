@@ -14,4 +14,4 @@ Das Raspberry Pi SmartHome Control ist eine Heimautomatisierungs Software für d
 * Benutzer zu Hause Funktion (stellt über Smartphones mit WLan fest ob jemand zu Hause ist)
 * Web und Smartphone Oberflächen die sehr individuell Einstellbar sind
 * verschiedene Styles
-* verteilte Installation Möglich
+* verteilte Installation möglich
