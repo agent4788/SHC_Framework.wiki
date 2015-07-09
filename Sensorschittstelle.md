@@ -1,7 +1,7 @@
 # Achtung: Mit Version 2.2 ändert sich die Schnittstelle komplett
 
 ### Das Sensor Protokoll des SHC
-Der Sensorempfänger kann nicht nur von den SHC eigenen Diensten Sensordaten empfangen, sonder praktisch aus jeder beliebigen Quelle. Daüfr wird ein sehr einfaches Protokoll verwendet so das es in den meisten Programmiersprachen sehr einfach zu implementieren sein sollte.
+Der Sensorempfänger kann nicht nur von den SHC eigenen Diensten Sensordaten empfangen, sonder praktisch aus jeder beliebigen Quelle. Dafür wird ein sehr einfaches Protokoll verwendet so das es in den meisten Programmiersprachen sehr einfach zu implementieren sein sollte.
 
 Der Sensorempfänger läuft als UDP Server und wartet auf Daten aus den Sensorquellen. Die IP und der Port lassen sich über die Konfiguration des Dienstes ganz einfach einstellen:
 
@@ -12,7 +12,7 @@ Um Sensordaten an den Sensorempfänger zu schicken muss lediglich ein JSON Objek
 **Das Protokoll**
 
     {
-        "sensorPointId" : [Integer: 0 - 998 | Eindeutige ID für den Sensor Punkt],
+        "sensorPointId" : [Integer: 0 - 998 | Eindeutige ID für den Sensorpunkt],
         "sensorTypeId" : [Integer: 1 - 6 | Typ Konstante, sagt dem Empfänger um was für einen Sensor es sich handelt],
         "sensorId" : [Integer: 0 - 999 | Eindeutige ID für den Sensor (wird die doppelt verwendet überschreiben sich die Sensoren gegenseitig)],
         "sensorValues" : [JSON Objekt | je nach Typ unterschiedlich]
@@ -41,9 +41,9 @@ Um Sensordaten an den Sensorempfänger zu schicken muss lediglich ein JSON Objek
         }
     }
 
-Für die Sensorpunkt ID und Sensor ID gilt wie bei den SHC eigenen Diensten das diese im Sensornetz Eindeutig sein müssen. Die Sensor Typ ID gibt den Typ des Sensors an und damit wie die Daten im SHC verarbeitet werden und wie diese in der Oberfläche behandelt werden.
+Für die Sensorpunkt ID und Sensor ID gilt wie bei den SHC eigenen Diensten das diese im Sensornetz eindeutig sein müssen. Die Sensor Typ ID gibt den Typ des Sensors an und damit wie die Daten im SHC verarbeitet werden und wie diese in der Oberfläche behandelt werden.
 
-**einfaches Beispielscript**
+**Einfaches Beispielscript**
 
     //Socket erstellen
     $socket = socket_create(AF_INET, SOCK_DGRAM, SOL_UDP);
