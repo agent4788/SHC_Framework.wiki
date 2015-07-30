@@ -93,3 +93,13 @@ Die URL sieht dann so aus:
 Die URL sieht dann so aus:
 
     index.php?app=shc&a&ajax=pushsensorvalues&spid=1&sid=5&type=6&v1=512
+
+### Sensorpunkt Spannung an das SHC Senden:
+**Beispiel:**
+* Sensor Punkt ID: spid=1 (Zahl zwischen 1 und 999)
+* Typ: type=999 (Typ, fest vorgegeben)
+* Spannung: v1=5.00 (Sensorpunktspannung in V) [zwischen 0.0 und 1000.0]
+
+Die URL sieht dann so aus:
+
+    index.php?app=shc&a&ajax=pushsensorvalues&spid=1&type=999&v1=3.75
