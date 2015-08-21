@@ -11,16 +11,6 @@ Alle Sensoren werden einem Sensorpunkt zugewiesen. Zum Beispiel wird ein Raspber
 Sensorpunkte die mit Batterie betrieben werden können an das SHC eine Batteriespannung melden, diese wird dann in der Sensorpunktverwaltung mit angezeigt, sowie die Zeit die seit dem letzten Kontakt vergangen ist.
 Die Sensorpunkt ID und auch die Sensor ID muss zwichen 1 und 998 liegen und muss Systemweit eindeutig sein. Zwei verschiedene Sensoren mit der gleichen ID würden sich überschreiben.
 
-## Sensor Empfänger aktivieren/konfigurieren
-Um Sensordaten im SHC zu verwenden muss zuerst der Sensor Empfänger aktivieren/konfigurieren werden. Der Sensor empfänger bekommt von allen möglcihen Datenquellen die Sensordaten per UDP gesendet. 
-Das SHC selbst liefert 2 Dienste mit die Sensordaten vom Raspberry Pi und vom Arduino an den Sensor Empfänger senden. Es können aber auch Sensordaten aus anderen Quellen kommen dazu muss die Schnittstelle wie in der Schnittstellenbeschreibung eingehaltenwerden.
-
-Um den Sensor Empfänger zu aktivieren muss die Koniguration des Sensor Empfängers mit folgendem Befehl aufgerufen werden:
-
-    /var/www/shc $ php index.php app=shc -sr -c
-
-Im Folgenden werden einige Konfigurationsdaten abgefragt. Ist das Autostartscript bereits aktiviert, startet der Dienst auch mit dem nächsten Neustart des Raspberry Pi automatisch.
-
 ## Sensoren am Raspberry Pi
 Sollen Sensordaten vom Raspberry Pi verwendet werden muss zuerst der Sensor Sender aktiviert werden, dazu muss die Konfiguration aufgerufen werden bei der auch der Dienst aktiviert werden kann.
 
