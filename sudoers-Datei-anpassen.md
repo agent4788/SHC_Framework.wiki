@@ -3,12 +3,12 @@ Da für einige Befehle root Rechte benötigt werden, muss für einige Funktionen
 ### Allgemeines zum bearbeiten der sudoers Datei
 Bevor man die sudoers Datei bearbeitet sollte ein Systembackup erstellt werden, da man bei Konfigurationsfehlern sich sehr schnell aus dem System aussperren kann. 
 Die sudoers Datei sollte nur mit visudo bearbeitet werden, da visudo zumindest noch eine Syntaxprüfung unternimmt um Fehler zu vermeiden.
-Für alle folgenden änderungen an der sudoers Datei sollte der Editor mit folgendem Befehl gestartet werden:
+Für alle folgenden Änderungen an der sudoers Datei sollte der Editor mit folgendem Befehl gestartet werden:
 
     sudo visudo
 
 ### schalten von Funksteckdosen mit pilight
-Nach der Pilight installation muss noch der pilight-send Befehl für den www-data User aktiviert werden.
+Nach der Pilight Installation muss noch der pilight-send Befehl für den www-data User aktiviert werden.
 Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
 
     www-data ALL = NOPASSWD:  /usr/local/bin/pilight-send
@@ -20,9 +20,15 @@ Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
     www-data ALL = NOPASSWD:  /opt/rcswitch-pi/send
 
 ### Herunterfahren/Neustart
-Damit die Buttons für das Herunterfahren/Neustarten funktionieren mussen die beiden Befehle ebenfalls für den www-data User aktiviert werden. Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
+Damit die Buttons für das Herunterfahren/Neustarten funktionieren müssen die beiden Befehle ebenfalls für den www-data User aktiviert werden. Dazu muss folgende Zeile in die sudoers Datei eingetragen werden:
 
     www-data ALL = NOPASSWD:  /sbin/reboot, /sbin/halt
+
+
+### WLan Status im PCC
+Um den WLan Status im PCC nutzen zu können muss folgender Eintrag in der sudoers Datei eingefügt werden.:
+
+    www-data ALL = NOPASSWD:  /sbin/iwconfig
 
 ### DHT Sensoren am Raspbery Pi
 Sollen DHT Sensoren am Raspberry Pi ausgelesen werdenn muss folgendes in die sudoers Datei eingetragen werden:
@@ -40,6 +46,7 @@ Zuletzt noch ein Beispiel mit der Zeile aus der sudoers Datei wenn alle Optionen
     www-data ALL = NOPASSWD: /opt/rcswitch-pi/send
     www-data ALL = NOPASSWD: /usr/local/bin/pilight-send
     www-data ALL = NOPASSWD: /sbin/reboot, /sbin/halt
+    www-data ALL = NOPASSWD: /sbin/iwconfig
     www-data ALL = NOPASSWD: /var/www/shc/shc/lib/external/python/dht.py
     www-data ALL = NOPASSWD: /var/www/shc/shc/lib/external/python/bmp.py
 
