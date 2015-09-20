@@ -72,7 +72,11 @@ Nach diesen Schritten ist die Weboberfläche einsatzbereit und sollte unter [htt
 
 Nachdem die Weboberfläche läuft ist es an der Zeit die wichtigsten Dienste zu installieren/konfigurieren.
 Im ersten Schritt wird der Sheduler Deamon benötigt, dieser sorgt für die Zeitschaltfunktionen, aktualisiert die Daten von Eingängen und Benutzern zu Hause. Dieser Dienst sollte immer laufen und kann auch nur in der Hauptinstallation genutzt werden.
-Der Sheduler muss nicht konfiguriert werden und kann somit sofort zum Test gestartet werden:
+Der Sheduler muss zuerst konfiguriert werden:
+
+    /var/www/shc $ php index.php app=shc -sh -c
+
+danach kann er mit folgendem Befehl zum Test gestartet werden:
 
     /var/www/shc $ php index.php app=shc -sh
 
