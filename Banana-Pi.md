@@ -62,14 +62,10 @@ Das SHC kann einfach in der aktuellsten Version von GitHub geholt werden und mus
     /var/www $ sudo mv SHC_Framework/ shc/
     /var/www $ cd shc/
     /var/www/shc $ sudo chmod 0777 -R ./
-    /var/www/shc $ php shc_install.php
+    /var/www/shc $ php install.php
     /var/www/shc $ sudo chmod 0777 -R ./
 
-Wer zusätzlich das PCC installieren möchte muss noch folgende Befehle ausführen:
-
-    /var/www/shc $ php pcc_install.php
-    /var/www/shc $ sudo chmod 0777 -R ./
-
+Während der Installation wird nach und nach gefragt welche APPs installiert werden sollen.
 Nach diesen Schritten ist die Weboberfläche einsatzbereit und sollte unter [http://localhost/shc?app=shc](http://localhost/shc?app=shc) erreichbar sein.
 
 ### 6. Sheduler Konfigurieren
@@ -80,7 +76,7 @@ Der Sheduler muss nicht konfiguriert werden und kann somit sofort zum Test gesta
 
     /var/www/shc $ php index.php app=shc -sh
 
-Erscheint nicht innerhalb von ca. 2 Minuten eine Fehlermeldung ist der Dienst lauffähig und der Testlauf kan mit STRG + C abgebrochen werden.
+Erscheint nicht innerhalb von ca. 2 Minuten eine Fehlermeldung ist der Dienst lauffähig und der Testlauf kann mit STRG + C abgebrochen werden.
 
 ### 7. Schaltserver konfigurieren
 
@@ -123,7 +119,7 @@ Rcswitch-pi sendet die 433MHz Befehle und wird wie folgt installiert:
 
 ### 9. sudoers Datei einrichten
 
-Welche anpassungen an der sudoers Datei nötig sind, ist in dem Artikel [[sudoers Datei anpassen|]] beschrieben.
+Welche Anpassungen an der sudoers Datei nötig sind, ist in dem Artikel [[sudoers Datei anpassen|]] beschrieben.
 
 ### 10. Autostart einrichten
 
@@ -139,4 +135,4 @@ Ist alles erfolgreich installiert und auch der Test erfolgreich durchlaufen kann
     /var/www/shc $ sudo mv shcd.sh /etc/init.d/shcd
     /var/www/shc $ sudo update-rc.d shcd defaults
 
-Nach einem weiteren Neustart des Systemes sollten alle Dienste automatisch starten und das SHC ist einsatzbereit.
+Nach einem weiteren Neustart des Systems sollten alle Dienste automatisch starten und das SHC ist einsatzbereit.
