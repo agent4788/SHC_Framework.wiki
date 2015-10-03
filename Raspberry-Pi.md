@@ -17,7 +17,7 @@ comming soon
 
 ### 2. Installation PHP und Webserver
 
-Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wie lighttpd installiert wird, Apache oder nginx können abergenau so verwendet werden.
+Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wie Apache installiert wird,  lighttpd oder nginx können aber genau so verwendet werden.
 
     ~ $ sudo apt-get update
     ~ $ sudo apt-get upgrade -y
