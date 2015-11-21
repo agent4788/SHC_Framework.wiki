@@ -15,6 +15,7 @@
  * [[Bedingungen|]]
  * [[Schaltpunkte|]]
  * [[Ereignisse|]]
+ * [[Unterstützte Hardware|]]
 
 ***
 
