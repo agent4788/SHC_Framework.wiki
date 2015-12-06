@@ -208,6 +208,7 @@ Datei: "shc/data/commands/web/testpage.class.php"
             $variable = 'hallo SHC';
             
             $tpl = SHC::getTemplate();
+            $tpl->assign('apps', SHC::listApps());
             $tpl->assign('style', SHC::getStyle());
             $tpl->assign('user', SHC::getVisitor());
     
