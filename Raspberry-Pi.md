@@ -25,7 +25,7 @@ Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wi
     ~ $ sudo apt-get install php5-common php5-cgi php5-cli php-apc
     ~ $ sudo apt-get install apache2 libapache2-mod-php5
 
-Falls Raspbian Jessie (Light) verwendet wird, muss der DocumentRoot des Webserver angepasst werden. Dazu in der Datei /etc/apache2/sites-available/000-default.conf die Zeile 12 mit folgendem Eintrag ersetzen und den Apache2 Server neu starten
+Falls Raspbian Jessie (Light) verwendet wird, muss der DocumentRoot des Webserver angepasst werden. Dazu in der Datei /etc/apache2/sites-available/000-default.conf die Zeile 12 mit folgendem Eintrag ersetzen und den Webserver neu starten
 
     /var/www
     sudo service apache2 restart
