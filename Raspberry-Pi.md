@@ -17,7 +17,7 @@ comming soon
 
 ### 2. Installation PHP und Webserver
 
-Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wie Apache installiert wird,  lighttpd oder nginx können aber genau so verwendet werden.
+Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wie Apache installiert wird, lighttpd oder nginx können aber genau so verwendet werden.
 
     ~ $ sudo apt-get update
     ~ $ sudo apt-get upgrade -y
@@ -25,11 +25,18 @@ Als erstes muss ein Webserver und PHP installiert werden, ich beschreibe hier wi
     ~ $ sudo apt-get install php5-common php5-cgi php5-cli php-apc
     ~ $ sudo apt-get install apache2 libapache2-mod-php5
 
+Falls Raspbian Jessie (Light) verwendet wird, muss der DocumentRoot des Webserver angepasst werden. Dazu in der Datei /etc/apache2/sites-available/000-default.conf die Zeile 12 mit folgendem Eintrag ersetzen und den Apache2 Server neu starten
+
+    /var/www
+    sudo service apache2 restart
+
 ### 3. Installation Redis und PHPRedis
 
 Redis kann einfach aus den Paketquellen installiert werden.
 
     ~ $ sudo apt-get install redis-server
+    ~ $ sudo apt-get install php5-redis
+
 
 PHPRedis muss von GitHub geholt und kompiliert werden.
 
