@@ -32,13 +32,13 @@ Falls Raspbian Jessie (Light) verwendet wird, muss der DocumentRoot des Webserve
 
 ### 3. Installation Redis und PHPRedis
 
-Redis kann einfach aus den Paketquellen installiert werden.
+Redis kann einfach aus den Paketquellen installiert werden (Jessie).
 
     ~ $ sudo apt-get install redis-server
     ~ $ sudo apt-get install php5-redis
 
 
-PHPRedis muss von GitHub geholt und kompiliert werden.
+PHPRedis muss von GitHub geholt und kompiliert werden (Wheezy).
 
     ~ $ sudo apt-get install php5-dev
     ~ $ cd /opt
